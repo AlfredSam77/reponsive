@@ -1,8 +1,9 @@
 body{
-    background-color: gainsboro;
+    background-color: pink;
+    
 }
 
-section,{
+section{
     align-self: center;
     align-items: center;
 }
